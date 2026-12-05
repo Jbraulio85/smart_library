@@ -42,7 +42,7 @@
     "swagger-ui-express": "^5.0.1",
     "tesseract.js": "^6.0.1",
     "uuid": "^11.1.0",
-    "vercel": "^41.0.2",
+    "vercel": "^68.6.0",
     "win-ca": "^3.5.1"
   },
   "devDependencies": {
